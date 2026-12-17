@@ -59,6 +59,14 @@ Animated 3D greeting cards in the browser, live at **[heartgift.app](https://hea
 
 ---
 
+## Certifications
+
+| Certificate | Issuer | Issued | |
+|---|---|---|---|
+| Building with the Claude API | Anthropic (Claude Academy) | Dec 2026 | <a href="https://academy.claude.com/verify/a81fc783f934bd8b01d239a3fc5a7417"><img src="https://img.shields.io/badge/Verify-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Verify certificate"/></a> |
+
+---
+
 ## On GitHub
 
 <img src="images/stats.svg" width="720" alt="GitHub stats: public repositories, stars, contributions in the last 12 months and the most used languages">
