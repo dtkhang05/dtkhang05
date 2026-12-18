@@ -64,6 +64,9 @@ Animated 3D greeting cards in the browser, live at **[heartgift.app](https://hea
 | Certificate | Issuer | Issued | |
 |---|---|---|---|
 | Building with the Claude API | Anthropic (Claude Academy) | Dec 2026 | <a href="https://academy.claude.com/verify/a81fc783f934bd8b01d239a3fc5a7417"><img src="https://img.shields.io/badge/Verify-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Verify certificate"/></a> |
+| Claude Code 101 | Anthropic (Claude Academy) | Dec 2026 | <a href="https://academy.claude.com/verify/d1be751e1e9a59834659449f45e14dbf"><img src="https://img.shields.io/badge/Verify-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Verify certificate"/></a> |
+| Claude Platform 101 | Anthropic (Claude Academy) | Dec 2026 | <a href="https://academy.claude.com/verify/ef81f520b78d9a9829f2601fc682eb4f"><img src="https://img.shields.io/badge/Verify-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Verify certificate"/></a> |
+| AI Capabilities and Limitations | Anthropic (Claude Academy) | Dec 2026 | <a href="https://academy.claude.com/verify/c1692c4c8e3510f2d0e60d83265f7402"><img src="https://img.shields.io/badge/Verify-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Verify certificate"/></a> |
 | AI Fluency for Builders | Anthropic (Claude Academy) | Dec 2026 | <a href="https://academy.claude.com/verify/bf7c769a0b87f0c37b310a4768ced4b3"><img src="https://img.shields.io/badge/Verify-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Verify certificate"/></a> |
 | AI Fluency for Students | Anthropic (Claude Academy) | Dec 2026 | <a href="https://academy.claude.com/verify/df450151c6e8595c0f3c54379dca1f38"><img src="https://img.shields.io/badge/Verify-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Verify certificate"/></a> |
 
